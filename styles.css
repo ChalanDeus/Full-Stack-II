@@ -1,0 +1,23 @@
+body {
+    background-color: beige;
+}
+
+.cabecera {
+    width: 380px;
+    height: 20px;
+    background-color: rgb(185, 230, 181);
+}
+
+img {
+    width: 300px;
+    height: auto;
+}
+
+.descripcion {
+    width: 380px;
+    height: 200px;
+    align-items: start;
+    color:aquamarine;
+    border: 5;
+
+}
