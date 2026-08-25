@@ -1,28 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Presentación</title>
-    <link href="styles.css" rel="stylesheet">
+    <title>Lista de Tareas Dom</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Presentación personal!</h1>
-    <h3>Sobre mí</h3>
-    <p>Hola a todos, soy Ernesto Vilches Chalan tengo 33 años, soy estudiante Analista Programador
-       mis hobbies son: ir al gym, escuchar música y jugar videojuegos,
-       juego Valorant pero solamente cuando estoy de vacaciones. Ya cuando entro a estudiar me pongo full focus al estudio. 
-       Voy a continuar con mis estudios en Ingenería Ciberseguridad.
-    </p>
-    <br>
-    <div class="cabecera">
-        <div>
-            Descripción: Este es un proyecto  de presentacion personal.
+    <div class="container">
+        <h1>Lista de Tareas</h1>
+
+        <div class="formulario">
+            <input type="text" id="taskInput" placeholder="Escribe una tarea">
+            <button id="addBtn">Agregar</button>
         </div>
-    <br> 
+        <ul id="taskList"></ul>
     </div>
-        <img src="img/752833245_1738177177499795_6831671142459078503_n.jpg" alt="Mi foto">
-    <br>
-    <a href="https://github.com/ChalanDeus" target="_blank">Mi github</a>
+    <script src="script.js"></script>
 </body>
 </html>
